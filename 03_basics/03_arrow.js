@@ -39,8 +39,8 @@ const user = {
 // }
 
 // Implicit Return
-// const addTwo = (num1, num2) => num1 + num2
+// const addTwo = (num1, num2) => num1 + num2 
 // const addTwo = (num1, num2) => (num1 + num2)
-const addTwo = (num1, num2) => ({username: "hitesh"})
+const addTwo = (num1, num2) => ({username: "hitesh"}) // return in object
 
 console.log(addTwo(3, 4));
